@@ -1,0 +1,58 @@
+.modern-about {
+  padding: 60px 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  text-align: center;
+  color: #fff;
+  background: linear-gradient(to right, #141e30, #243b55);
+  border-radius: 20px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.3);
+}
+
+.about-text h2 {
+  font-size: 2.8rem;
+  margin-bottom: 20px;
+  color: #4db8ff;
+}
+
+.about-text p {
+  font-size: 1.2rem;
+  line-height: 1.8;
+  margin-bottom: 20px;
+}
+
+.about-skills {
+  margin-top: 40px;
+}
+
+.about-skills h3 {
+  font-size: 1.8rem;
+  color: #4db8ff;
+  margin-bottom: 20px;
+}
+
+.skill-icons {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.skill-icons div {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-size: 2rem;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.skill-icons div:hover {
+  transform: scale(1.1);
+}
+
+.skill-icons span {
+  font-size: 0.9rem;
+  margin-top: 8px;
+  color: #ccc;
+}
